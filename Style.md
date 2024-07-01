@@ -127,22 +127,3 @@
     background: var(--logo-green1-light);
     padding: 10px;
 }
-
-/* past description page styles (1) */
-.contentbox:nth-child(4n-3){
-    background: var(--logo-blue);
-}
-.contentbox:nth-child(4n-2){
-    background: var(--logo-green1);
-}
-.contentbox:nth-child(4n-1){
-    background: var(--logo-green2);
-}
-.contentbox:nth-child(4n){
-    background: var(--logo-green3);
-}
-.contentbox{
-    padding: 20px;
-}
-.contentbox h3{
-    position: relative;
