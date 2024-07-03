@@ -1,10 +1,13 @@
 {% extends "layout.html" %}
 
-{% block title %}Team{% endblock %}
+{% block title %}Team {% endblock %}
+{% block lead %}The best team  {% endblock %}
 
+{% block page_content %}
 {% block cover %}
 <div data-depth="0.3" class = "img-bkg para-img"><img src = "https://static.igem.wiki/teams/4880/wiki/bkgs/team-2.png"></div>
-<div data-depth="0.35" class = "img-bkg para-img" id = "subj"><img src = "https://static.igem.wiki/teams/4880/wiki/bkgs/team-1c.png"></div>
+<div data-depth="0.35" class = "img-bkg para-img" id = "subj"><img src = “
+”</div>
 <div data-depth="0.5" class = "cover-content para-txt" id = "con">
 	<div class = "cover-header-wrap"><h1 class = "text-grad-team">Team</h1></div>
 </div>
@@ -20,222 +23,307 @@
 	$("subj").style.width = "75%";
 </script>
 <div class = "contents-wrap section-wrap clearfix">
-	<a id = "lk1" href = "#lk1"><img src = "https://static.igem.wiki/teams/4880/wiki/project-stock/linker.svg" class = "linker"></a>
+	<a id = "lk1" href = "#lk1"><img src = "" class = "linker"></a>
 	<div class = "contents-aside">
 		<div class = "contents-table">
 			<ul>
 				<li><a id = "l0" href = "#team-leaders"><div class = "contents-table-highlight"></div><div class = "square contents-table-bullet"></div><h5>Team Leaders</h5></a></li>
 				<li><a id = "l1" href = "#section-leaders"><div class = "contents-table-highlight"></div><div class = "square contents-table-bullet"></div><h5>Section Leaders</h5></a></li>
 				<li><a id = "l2" href = "#members"><div class = "contents-table-highlight"></div><div class = "square contents-table-bullet"></div><h5>Members</h5></a></li>
-				<li><a id = "l3" href = "#instructors"><div class = "contents-table-highlight"></div><div class = "square contents-table-bullet"></div><h5>Instructors</h5></a></li>
+				<li><a id = "l3" href = "#advisors"><div class = "contents-table-highlight"></div><div class = "square contents-table-bullet"></div><h5>Instructors</h5></a></li>
 			</ul>
 		</div>
 	</div>
-	<div class = "contents-main">
-		<div class = "timeline-wrap">
-			<div class = "timeline-content">
-				<h1 class = "text-grad-logo">Team BASIS-China 2023</h1>
-				<p>We are a team comprised of 18 high school students from five different BASIS China schools and 8 dedicated instructors, each specializing in diverse areas of expertise. This is the first time that we have come together to collectively pursue a shared, thrilling goal. Our participation in the iGEM competition is an embarkment on an extraordinary journey, destined to create cherished memories that will last a lifetime.</p>
-			</div>
-			<div class = "timeline-content">
-				<h2 id = "team-leaders"><b>Team Leaders ///</b></h2>
-			</div>
-			<div class = "timeline-content clearfix">
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Vivi Xia <span class = "tag tag-school">Lab B (Lead)</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/vivi-xia.jpg">
-							<p>
-								Hi! I'm Vivi Xia, currently a 10th grader at BASIS International School Park Lane Harbor. In the 2023 BASIS-CHINA iGEM team, I take on the role of student leader. I am mainly in charge of overall planning and coordination. This is my first time participating in iGEM. I am fascinated by the world of biology and would like to take this opportunity to explore the field of synthetic biology in more depth. Besides biology, I also have special interests in art, music, sports, and the study of languages. In my spare time, I love to spend time alone painting or playing cello, and out of the many sports I enjoy, my favorites are yoga and basketball. Lastly, I also enjoy studying different languages. I can speak Chinese, Spanish, and English fluently, a little German, and I'm also currently learning French. I look forward in working together with my teammates and hope that we can all enjoy and learn a lot from this special experience!
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Coco Li <span class = "tag tag-school">Lab A</span><span class = "tag">Wet Lab</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/coco-li.jpg">
-							<p>
-								I'm Coco Li from BBSZ. I love biology because it always fascinates me how complicated and beautiful life is. Synthetic biology is just another realm of applying that knowledge and using life as a tool. I also have a lot of other interests, like music, sports, art, traveling, watching tv, and playing video games. One of my favorites is probably music. I play a few musical instruments, including bass and guitar. I think going onto a stage with an instrument and performing is like going to a different world in which everyone can understand each other in the language of music. It's cool! I hope that through this iGEM journey, I can learn so much more about biology and teamwork and that kind of stuff. Let's go!
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Lucy Sheng <span class = "tag tag-school">Lab B</span><span class = "tag">Dry Lab</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/lucy-sheng.jpg">
-							<p>
-								Hello everybody! I am Lucy from BIPH. I am one of the vice leaders of our iGEM team, responsible for any dry-experiment-related stuff. Other than academics, I love to sleep in comfortable cushions, listen to all sorts of music, play bamboo flute and watch tv shows. The main reason of me participating in iGEM this year would be that I wish to gain some insight in the field of synthetic biology, with a broader goal of expanding my vision in biology.
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class = "timeline-content">
-				<h2 id = "section-leaders"><b>Section Leaders ///</b></h2>
-			</div>
-			<div class = "timeline-content clearfix">
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Aaron Wang <span class = "tag tag-school">Lab A</span><span class = "tag">Wiki</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/aaron-wang.jpg">
-							<p>
-								My name is Aaron Wang from BASIS International School Shenzhen. I believe in a chaotic universe, and what better way to bring order from chaos than to single-handedly manage the wiki, software, and modeling aspects of our project. (Yes, I can be blamed for essentially all the code on this site.) I hope to study the physical universe in the future; and in this team I gained valuable practical experience in working scientifically and as a team member. Among my many interests is science fiction. 
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Cindy Tian <span class = "tag tag-school">Lab C</span><span class = "tag">Art & Design</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/cindy-tian.jpg">
-							<p>
-								Hi, I'm Cindy, 14, 10th grade. I engage in almost every expirment that take place in the history of this team before we started our promotion video even though I am the leader of the Design group. But also, I am the co-director of our Promotion Video, the leading and only standing photographer, and pro bably a co-director of the up coming Presentation Video. My interest is wide, too wide, proven by the footprints I left everywhere on the record of this team.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Ella Meng <span class = "tag tag-school">Lab B</span><span class = "tag">Human Practice</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/ella-meng.jpg">
-							<p>
-								Hello, my name is Ella, a student at BASIS International School Park Lane Harbor. In our IGEM team, I'm the team leader of the group HP. IGEM encourages our creativity and sense of responsibility. In this teamwork process, all students, including me, can learn a lot from others so that everyone can improve.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Max Xu <span class = "tag tag-school">Lab C</span><span class = "tag">Marketing</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/max-xu.jpg">
-							<p>
-								Hello everyone, I am Max from BASIS Parklane Harbour, and I am also the leader of the publicizing team in the BASIS iGEM team. I usually like to sing and play badminton, and of course, I also like to talk. It is a great pleasure to participate in this competition, and I hope our team can achieve good results in this competition.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Phoebe Liang <span class = "tag tag-school">Lab B</span><span class = "tag">Presentation</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/phoebe-liang.jpg">
-							<p>
-								Hi! I'm Phoebe Liang, a 10th grader from BASIS Bilingual School. In the 2023 BASIS-CHINA iGEM team, I take on the role of leader of the presentation team. This is my first year participating in iGEM and I am mainly engaging in HP and Lab. I am looking forward to learning more about synthetic biology, as well as my communication and cooperation skills through this project. I hope to bring something to iGEM and learn something from it.
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>			
-			<div class = "timeline-content">
-				<h2 id = "members"><b>Members ///</b></h2>
-			</div>
-			<div class = "timeline-content clearfix">
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Albert Jiang <span class = "tag tag-school">Lab C (Lead)</span><span class = "tag">Wet Lab</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/albert-jiang.jpg">
-							<p>
-								My name is Albert, I  am currently enrolled BASIS Shenzhen as a 10th grade student. I have been interested in IGEM and Biology since 7th grade and look forward to doing my best for this team and community in my position as leader for Lab group C!
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Duke Song <span class = "tag tag-school">Lab C</span><span class = "tag">Marketing</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/duke-song.jpg">
-							<p>
-								My name is Duke, and I am a member of both the third experiment group and the publicity team. My school is the BASIS Park Lane Harbour International School, and I like biology-related courses, such as the dissection course I signed up for before, which I think is very interesting. My hobbies outside of school include playing the piano and basketball.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Felix Cheng <span class = "tag tag-school">Lab A</span><span class = "tag">Human Practice</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/felix-cheng.jpg">
-							<p>
-								Hi there, I am Felix Cheng from BASIS-China iGEM Teams 2023, a current 11th grader at BIPH. Biology is always my favorite subject for my four years in this school, it is my honor to have the chance to participate in this universal grand celebration of biology. iGEM provides me the chance to embrace my biology knowledge and apply it to the improvement of our human society, most importantly, to first experience the life of a scientist, to accomplish my dream. And again, I sincerely thank my teams and leading teachers for leading me to iGEM, where I find my future and true self.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Felix Wu <span class = "tag tag-school">Lab A</span><span class = "tag">Human Practices</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/felix-wu.jpg">
-							<p>
-								My name is Felix Wu and this is my first year in iGEM. Being a Grade 11 high school student, I have studied at BASIS International School for more than four years and my favorite subtopic in our school is molecular biology. I am responsible for propaganda, some experiments, and speeches in our iGEM team. I hope to learn more knowledge from this iGEM competition.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Helen Yu <span class = "tag tag-school">Home Lab</span><span class = "tag">Art & Design</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/helen-yu.jpg">
-							<p>
-								Hello, I am Helen Yu, a 10th grader at BASIS International school Hangzhou. I like music, so I often spend my extra time listening to songs. I attended iGEM because I like biology and chemistry, and this program involved both subjects. Another obvious reason is that this program can bring me many experiences and act as a lead to my research dream
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Jarita Wen <span class = "tag tag-school">Lab C</span><span class = "tag">Art & Desgn</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/jarita-wen.jpg">
-							<p>
-								I am Jarita Wen from BIPH. I am a member of IGEM and I involve in the wet experiments and art team. The reason I joined IGEM is I was interested in biology for a long time and I Inadvertently discovered the discipline of synthetic biology and want to learn more about it.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Jeff Chen <span class = "tag tag-school">Home Lab</span><span class = "tag">Art & Design</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/jeff-chen.jpg">
-							<p>
-								My name is Jeff, and I studied at Hangzhou Basis for four years. I've achieved level 9 in Chinese painting and am now part of the design group for our Igem team, which is a very challenging and rewarding experience.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Jerry Yan <span class = "tag tag-school">Lab A (Lead)</span><span class = "tag">Wet Lab</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/jerry-yan.jpg">
-							<p>
-								I am Jerry Yan, a 10th grade student at BASIS international school Shenzhen. To be honest, I am much of a stable person, I don't like changes to my life, which allows me to stick to things I like, such as biology! My main aspect of interest is botany and synthetic biology, which brings me to iGEM. Over the entire course of the project, I contributed to wet lab experiments and human practices. I seek to expand my insight of biology and expand knowledge in an aspect that was completely new to me before.
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Johnny Yi <span class = "tag tag-school">Lab B</span><span class = "tag">Wet Lab</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/johnny-yi.jpg">
-							<p>
-								Hi, I'm Johnny. I'm a 10th grader from BASIS International School Park Lane Harbour. I love playing soccer and listening to music. I've always loved studying Biology and this is my first year participating in the iGEM competition. My main roles in the team are modeling and wiki building. I'm having a great experience in iGEM this year and I look forward to making something truly fascinating!
-							</p>
-						</div>
-					</div>
-				</div>
-				<div class = "container-resp">
-					<div class = "box-resp">
-						<h3>Memo Su <span class = "tag tag-school">Home Lab</span><span class = "tag">Marketing</span></h3>
-						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/memo-su.jpg">
-							<p>
-								I'm Memo, I'm from Guangzhou BASIS International School. I am 16 years old and my favorite subject is Biology (this is why I want to come to iGEM I have many hobbies, mostly sports). like kayak ball, basketball, and football are some of my favorite sports. Besides sports, in my spare time, I also play games (mobile games).
-							</p>
-						</div>
-					</div>
-				</div>
-			</div>
-			<div class = "timeline-content">
-				<h2 id = "instructors"><b>Instructors ///</b></h2>
-			</div>
-			<div class = "timeline-content clearfix">
+<div class="row">
+  <div class="col-8">
+    <h2>Team Basis-China 2024 </h2>
+    <hr>
+    <ul>
+      <li>This year, we have 20 people in total, and each of us participates in different teams to help with the development of our project. In total, there are five groups: HP, wiki,  design, experimental, and video. We will focus on global environmental pollution-related issues and provide practical solutions.</li>
+
+
+      <li>Include pictures of your teammates, don't forget instructors and advisors!</li>
+      <li>You can add a small biography or a few words from each team member, to tell us what you like, and what motivated you to participate in iGEM.</li>
+      <li>Take team pictures! Show us your school, your lab and little bit of your city.</li>
+      <li>Remember that image galleries can help you showcase many pictures while saving space.</li>
+      
+    </ul>
+    <div class="bd-callout bd-callout-info"><strong>Important:</strong> Your wiki pages will be archived at the end of the iGEM season and this content will remain online. Please keep this in mind as you post photos and personal information on this page.</div>
+  </div>
+  <div class="col-4">
+    <h2>Inspirations</h2>
+    <hr>
+    <ul>
+      <li><a href="https://2019.igem.org/Team:CU/Team">2019 CU</a></li>
+      <li><a href="https://2019.igem.org/Team:UANL/Team">2019 UANL</a></li>
+      <li><a href="https://2019.igem.org/Team:William_and_Mary/Team">2019 William and Mary</a></li>
+      <li><a href="https://2020.igem.org/Team:BOKU-Vienna/Team">2020 BOKU Vienna </a></li>
+      <li><a href="https://2020.igem.org/Team:CAU_China/Team_Member">2020 CAU China</a></li>
+      <li><a href="https://2020.igem.org/Team:Lethbridge/Members">2020 Lethbridge</a></li>
+    </ul>
+  </div>
+</div>
+
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Elaine Xin</h2>
+           <h5>Main Leader,Lab,Design</h5>
+        <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1221719812828-pic.jpg" >
+      
+        <p>
+            My life motto aligns with the meaning of my name, Elaine: shining light, inspiration, a calling to shine one’s light in the world. I vow to both empower and be empowered, to shine brightly in every reach of my ability. For every individual awaiting a brighter, less agonized world, I embrace each opportunity as a step toward this lofty yet luminous goal.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Beyond Yang</h2>
+           <h5>Vice leader,Lab,Modle,HP</h5>
+        <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1101719804292-pic.jpg" >
+     
+        <p>
+            Hi! My name's Beyond, an ENTJ. I'm in Grade 8 at BASIS International School Sichuan. I enjoy biology, swimming, Chinese traditional painting... In iGEM, I'm responsible for HP, dry lab, and wiki. I know C++ and Python, and I've studied some psychology. Despite being only in 8th grade, I've attempted to learn part of Calculus AB.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Diarmuid Chu</h2>
+           <h5>Vice leader,Lab,modle</h5>
+        <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1301719816679-pic.jpg" ">
+        <p>
+           My name is Diarmuid and I am a Grade 9 student in BASIS Bilingual School Shenzhen.  Biology is my favorite subject because exploring life can enhance our understanding of this world. I also like swimming and playing soccer. In my spare time, I will play my violin and read books. I would like to read detective and historical books. I am a positive boy. Talking with others is very such a pleasure for me. I have a good temper and I barely be angry with others.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Alexandra Zhang</h2>
+           <h5>Lab(lead)</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1291719812854-pic.jpg" >
+        <p>
+        I am Alexandra, and I am a 10th-grade student from BASIS International School Nanjing. In school, I enjoy learning Biology which is my favorite subject, and drama. In my spare time, I enjoy appreciating literary works and documenting my life through writing poetry and essays. I'm also interested in sports, such as running, basketball, badminton, and swimming. I'm keen to embrace new things and think from different perspectives. Although I'm generally quiet, I really hope to meet like-minded friends.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Emma Guo</h2>
+           <h5>Lab(lead),Video</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1111719804300-pic-thumb.jpg" >
+        <p>
+        My name is Emma, I’m currently in eighth grade at BASIS Bilingual School Shenzhen. Biology has been my passion ever since 6th grade, learning about how our body performs day-to-day functions has been a source of fascination to me. Thus, I chose to pursue my passion by entering the iGEM competition. I am one of the experimental leaders in our team, and I am also a part of the HP and promotion video groups. Other than biology, I am also into debate and squash. I have been debating for two years in both PF and BP debates. And I play squash in my free time. I look forward to participating in the iGEM competition.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Nunu Liu</h2>
+           <h5>Wiki&modeling(lead),Design</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1161719804307-pic.jpg" >
+        <p>
+        Hey there, I'm Nunu! Right now, I'm in 9th grade at BASIS International School Park Lane Harbour, and joining iGEM has been so exciting. I've been passionate about volleyball since 6th grade and have been working hard to improve ever since. I play as a setter on the volleyball team. 
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Stephanie Emhenya</h2>
+           <h5>Lab(lead),Wiki&modeling,promotion</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1201719812823-pic.jpg">
+        <p>
+        I’m Stephanie, a current Grade 10 student at BASIS International School Guangzhou who has a lot of passion for studying STEM. I have participated in many different projects, but never with this many group mates. I really hope that we can enjoy our time together!
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Sophia Li</h2>
+           <h5>HP(lead),Lab</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1181719804308-pic.jpg">
+        <p>
+        Hello everyone! I am the leader of HP group, Sophia Li. I am currently attending 9th grade in BASIS Nanjing. I like to sing, teach, and draw comics. I am also really interested in Synthetic Biology and Computer Science, so I attended iGEM.  I will use my professional skills, biological knowledge, and excellent leadership to compete for the grand prize together with our team!
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Miya Yang</h2>
+           <h5>HP(lead),Lab</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1211719812825-pic.jpg" >
+        <p>
+        My name is Miya Yang, and I am 14 and currently attending 8th grade at BASIS International School Shenzhen. I am very enthusiastic about Biology, especially regarding zoology. I really enjoy doing experiments, mostly in genetic engineering. I love reading in my spare time, and I am particularly interested in long dystopian novels.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+
+ <div class = "timeline-content clearfix">
+     <div class="container-resp">
+    <div class="box-resp">
+        <h2>Alan Wen</h2>
+           <h5>Design(lead),Lab</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1241719812833-pic.jpg">
+        <p>
+        Hello everyone, my name is Tianlin Alan Wen, I'm currently a 9th-grade student studying at BASIS International School Park Lane Harbour. One of my favorite extracurricular activities is painting (studying it for 6 years already), and I'm excited to meet great painters and designers. Also, please contact me if you play table tennis (almost nobody plays it in BASIS). It is a great honor to join the iGEM family to further explore biology and have the opportunity to solve global issues that are related to everyone.
+        </p>
+    </div>
+</div>
+  </div>
+  </div>
+
+ <div class = "timeline-content clearfix">
+     <div class="container-resp">
+    <div class="box-resp">
+        <h2>Allen Yang</h2>
+           <h5>Lab,HP</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1231719812832-pic-thumb.jpg">
+        <p>
+        Hi, My name is Allen Yang, and I am a 10th grader from BASIS International School Shenzhen.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Summer Wu </h2>
+           <h5>Lab,Design</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1281719812848-pic.jpg">
+        <p>
+        My name is Summer Wu, I am a team member of the design group, currently in ninth grade. I only know a small part of synthetic biology, so I am looking forward to learning more about this topic. At the same time, I also wish our iGEM team could crash through the competition and end up in the top 5 schools around the world!
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+     <div class="container-resp">
+    <div class="box-resp">
+        <h2>John Zhao</h2>
+           <h5>Lab,promotion</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1141719804303-pic.jpg" >
+        <p>
+        Hi, My name is John, and I am an 8th grader from BASIS International School Shenzhen.
+        </p>
+    </div>
+</div>
+  </div>
+    </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Ray Zhao</h2>
+           <h5>Lab,Design,promotion</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1151719804304-pic.jpg">
+        <p>
+        I am Ray Zhao from BASIS International School Hangzhou. This is the first time I participated in the iGEM competition, and I have already seen so much potential in synthetic biology that I have started to love it. My other interests are reading science fiction novels, writing creative stories, creating artwork from my imagination, and playing sports of all kinds. I hope that by exploring the applications of synthetic biology with my team this year, I can learn more about this new realm of science and have a great time!
+        </p>
+    </div>
+</div>
+  </div>
+  </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Rachal</h2>
+           <h5>Lab,Wiki</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1171719804308-pic.jpg" >
+        <p>
+        My name is Rachel from BASIS International School Guang Zhou. I'm intressted in Biology and Psychology. My intrest may include drawing, swimming, bakeing.
+        </p>
+    </div>
+</div>
+  </div>
+  </div>
+ <div class = "timeline-content clearfix">
+  <div class="container-resp">
+    <div class="box-resp">
+        <h2>Steven Liu</h2>
+           <h5>Lab,promotion</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1271719812846-pic.jpg" >
+        <p>
+        My name is Steven. I am fourteen years old and I am in eighth grade in BASIS International School Guangzhou. I have a strong interest in biology and chemistry. I often research and discuss knowledge about these topics in school. I also have many other hobbies, such as video editing and programming. I like these hobbies very much and plan to continue to learn them. I hope to learn more about synthetic biology and make more friends in the competition.
+        </p>
+    </div>
+</div>
+  </div>
+  </div>
+ <div class = "timeline-content clearfix">
+<div class="container-resp">
+    <div class="box-resp">
+        <h2>Harry Hu</h2>
+           <h5>Lab,HP</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/1131719804302-pic.jpg">
+        <p>
+        Hi, my name is Harry from BASIS International School Guangzhou. My varied interests, like water polo, off-road driving, reading, and video games, have helped me develop important skills such as teamwork, and creativity. These qualities match well with my interest in iGEM and its focus on the human aspects of the work. iGEM is an excellent opportunity to combine my passions and allow me to contribute to synthetic biology to benefit society.
+        </p>
+    </div>
+</div>
+  </div>
+  </div>
+ <div class = "timeline-content clearfix">
+    <div class="container-resp">
+       <div class= "box-resp">
+        <h2>Emily Dong</h2>
+           <h5>Lab,HP</h5>
+           <div class="img">
+            <img src="https://static.igem.wiki/teams/5236/team-members-pic/31719821155-pic.jpg">
+              <p>
+        My name is Emily and I'm from Basis Bilingual School Chengdu. I'm a part of HP，Wiki and Wetlab member in the team. I enjoy learning biology and chemistry in school. I also participated extracurricular activities like the school team of basketball and volleyball and it gives me lots of fun. I hope I could explore and learn more in synthetic biology and have fun in the iGEM competition.
+          </p>
+      </div>
+    </div>
+      </div>
+        </div>
+
+
+		 <div class = "timeline-content clearfix">
 				<div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Jie Pan <span class = "tag">PI</span></h3>
@@ -246,7 +334,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+				
+                <div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Boxuan Tu <span class = "tag">Secondary PI</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/boxuan-tu.jpg">
@@ -256,7 +345,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+				
+                <div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Peiyao Cheng <span class = "tag">Secondary PI</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/peiyao-cheng.jpg">
@@ -266,7 +356,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+				
+                <div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Zixi Chen <span class = "tag">Instructor</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/zixi-chen.jpg">
@@ -276,7 +367,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+				
+                <div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Jiangxin Wang  <span class = "tag">Advisor</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/jiangxin-wang.jpg">
@@ -286,7 +378,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+			
+            	<div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Weizhao Chen <span class = "tag">Advisor</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/weizhao-chen.jpg">
@@ -296,7 +389,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+			
+            	<div class = "container-resp">
 					<div class = "box-resp">
 						<h3>Jingwen Huang  <span class = "tag">Advisor</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/jingwen-huang2.jpg">
@@ -306,7 +400,8 @@
 						</div>
 					</div>
 				</div>
-				<div class = "container-resp">
+				
+                <div class = "container-resp">
 					<div class = "box-resp">
 						<h3>He Yang <span class = "tag">Advisor</span></h3>
 						<div class = "img"><img src = "https://static.igem.wiki/teams/4880/wiki/team/he-yang.jpg">
@@ -316,9 +411,17 @@
 						</div>
 					</div>
 				</div>	
-			</div>
-		</div>
-	</div>
+ <div class = "container-resp">
+    <div class="box-resp">
+      <div class= "box-resp"
+        <h2>Spark Zhao</h2>
+           <div class="img">
+            <img src= "https://static.igem.wiki/teams/5236/team-members-pic/1261719812842-pic.jpg" >
+        <p> My name is Spark Zhao, and I am glad to be the advisor for our iGEM team this year. I published a paper about a new computer vision algorithm at the OCEANS 2023 Conference held by IEEE. In addition, I had won the Finalist award for the HiMCM competition for two years straight. For this year, I help the team by advising on dry lab (AI algorithms and mathematical models)</p>
+           </div>
+           <p> Yang he </p>
+        </div>
+    </div>
 </div>
 
 <script>
@@ -346,49 +449,7 @@
 	});
 
 </script>
-	<!-- <div class = "container-resp">
-		<div class = "square circle-wrap">
-			<div class = "img img-fit">
-				<img src = "https://static.igem.wiki/teams/4880/wiki/test-image.jpg">
-				<div class = "label"><h3>Max Xu</h3></div>
-			</div>
-			<div class = "overlay">
-				<div class = "img-half img-fit"><img src = "https://static.igem.wiki/teams/4880/wiki/test-image.jpg"></div>
-				<div class = "desc-half">
-					<h3>Max Xu</h3>
-					<div class = "tags">
-						<span class = "tag tag-school">BIPH</span><span class = "tag">Marketing</span>
-					</div>
-					<p>Hello, I am Max, I am a guy who is in charge of doing stuff for our lab group.</p>
-				</div>
-			</div>
-		</div>
-	</div> -->
-
-<!-- <div class="row">
-	<div class="col-8">
-		<h2>What should this page contain?</h2>
-		<hr>
-		<ul>
-			<li>Include pictures of your teammates, don't forget instructors and advisors!</li>
-			<li>You can add a small biography or a few words from each team member, to tell us what you like, and what motivated you to participate in iGEM.</li>
-			<li>Take team pictures! Show us your school, your lab and little bit of your city.</li>
-			<li>Remember that image galleries can help you showcase many pictures while saving space.</li>
-		</ul>
-		<div class="bd-callout bd-callout-info"><strong>Important:</strong> Your wiki pages will be archived at the end of the iGEM season and this content will remain online. Please keep this in mind as you post photos and personal information on this page.</div>
-	</div>
-	<div class="col-4">
-		<h2>Inspirations</h2>
-		<hr>
-		<ul>
-			<li><a href="https://2019.igem.org/Team:CU/Team">2019 CU</a></li>
-			<li><a href="https://2019.igem.org/Team:UANL/Team">2019 UANL</a></li>
-			<li><a href="https://2019.igem.org/Team:William_and_Mary/Team">2019 William and Mary</a></li>
-			<li><a href="https://2020.igem.org/Team:BOKU-Vienna/Team">2020 BOKU Vienna </a></li>
-			<li><a href="https://2020.igem.org/Team:CAU_China/Team_Member">2020 CAU China</a></li>
-			<li><a href="https://2020.igem.org/Team:Lethbridge/Members">2020 Lethbridge</a></li>
-		</ul>
-	</div>
-</div> -->
 
 {% endblock %}
+
+
